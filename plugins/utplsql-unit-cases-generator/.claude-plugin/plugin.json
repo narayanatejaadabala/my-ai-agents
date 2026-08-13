@@ -1,0 +1,4 @@
+{
+  "name": "utplsql-unit-cases-generator",
+  "description": "Write-only utPLSQL v3 test generation for one Oracle PL/SQL object, via a single-phase agent driven by /utplsql-unit-cases-generator. Characterizes today's behavior with meaningful, self-documenting test data and never compiles, runs or refactors anything, so it needs no database connection, no utPLSQL install and no privileges. Use when asked to write, author or generate utPLSQL test cases or a test suite for a package, procedure or function without executing them, or to produce a characterization suite for code review."
+}

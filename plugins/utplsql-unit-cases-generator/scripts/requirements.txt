@@ -1,0 +1,4 @@
+# Dependency for the no-SQLcl backend (scripts/oracledb_runner.py).
+# Install user-level (no admin):  python -m pip install --user -r requirements.txt
+# Thin mode needs no Oracle client.
+oracledb>=2.0

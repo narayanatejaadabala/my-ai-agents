@@ -1,0 +1,31 @@
+{
+  "name": "my-ai-agents",
+  "owner": {
+    "name": "Narayana Teja Adabala",
+    "url": "https://github.com/narayanatejaadabala"
+  },
+  "description": "Personal collection of Claude Code agents and skills.",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "plsql-testing",
+      "source": "plsql-testing",
+      "description": "Generate, run and consolidate utPLSQL unit tests for an Oracle PL/SQL object. 3-phase gated pipeline via /plsql-test: refactor analysis, test generation, then compile + run + coverage. Pure python-oracledb, no SQLcl or JDK required.",
+      "version": "1.0.0",
+      "author": { "name": "Narayana Teja Adabala" },
+      "category": "testing",
+      "tags": ["oracle", "plsql", "utplsql", "unit-testing", "code-coverage", "refactoring"]
+    },
+    {
+      "name": "utplsql-unit-cases-generator",
+      "source": "utplsql-unit-cases-generator",
+      "description": "Write-only utPLSQL test generation via /utplsql-unit-cases-generator. Produces a characterization suite plus a generation report and never compiles, runs or refactors anything, so it needs no database at all.",
+      "version": "1.0.0",
+      "author": { "name": "Narayana Teja Adabala" },
+      "category": "testing",
+      "tags": ["oracle", "plsql", "utplsql", "unit-testing", "characterization-tests", "code-review"]
+    }
+  ]
+}

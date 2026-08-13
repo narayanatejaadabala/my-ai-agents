@@ -1,0 +1,6 @@
+# Local DB credentials — never commit
+*.local.json
+.claude/db-credentials.local.json
+
+__pycache__/
+*.pyc

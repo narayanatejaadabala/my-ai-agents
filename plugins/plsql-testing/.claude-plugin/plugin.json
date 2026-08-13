@@ -1,0 +1,4 @@
+{
+  "name": "plsql-testing",
+  "description": "Generate, run and consolidate utPLSQL unit tests for one Oracle PL/SQL object via a 3-phase gated agent pipeline: refactor analysis (plsql-refactor) -> test generation (plsql-test-gen) -> compile, run and coverage (plsql-test-runner), driven by the /plsql-test command with a user gate between every phase. All database access is pure python-oracledb: no SQLcl, no JDK, no Oracle client, no admin rights. Use when asked to unit-test or characterize a package, procedure or function, write AND run utPLSQL suites, get code coverage, handle COMMIT-proc test isolation or fixtures, or install utPLSQL on a database."
+}
